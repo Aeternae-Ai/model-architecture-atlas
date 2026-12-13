@@ -1,0 +1,131 @@
+{
+  "release_id": "AET-PUB-ATLAS-002",
+  "title": "Model Architecture Atlas",
+  "publisher": "AETERNAE AI Research LLC",
+  "version": "2.0.1",
+  "publication_status": "Public research edition",
+  "inventory_cutoff_utc": "2026-12-11T22:37:38Z",
+  "pdf": {
+    "file": "AETERNAE-Model-Architecture-Atlas-2.0.1.pdf",
+    "sha256": "042d9d41b7eebee346dc293abae2c625a9eb2eec9e3a11968550cd5986a9cf5d",
+    "pages": 2147,
+    "pages_rendered": 2147,
+    "bookmarks": 840,
+    "internal_links": 16604,
+    "external_link_annotations": 11923,
+    "overlaps_detected": 0,
+    "clipping_detected": 0,
+    "embedded_files": 0,
+    "checked": "Page layout and link destinations checked. A stored destination does not guarantee future access."
+  },
+  "page_map": {
+    "Cyber capabilities": 8,
+    "Qwen coding": 177,
+    "Profile index": 396,
+    "Open questions": 2088,
+    "Community releases": 2100,
+    "Source checks": 2147
+  },
+  "profile_counts": {
+    "profiles": 774,
+    "reported_measurements": 1322,
+    "measured_profiles": 519,
+    "open_questions": 332,
+    "profiles_with_open_questions": 296
+  },
+  "inherited_result_sample": {
+    "population": 1107,
+    "sample": 80,
+    "categories": 29,
+    "values_located_in_text": 57,
+    "secondary_only": 9,
+    "unconfirmed": 14,
+    "other_records_sharing_unavailable_sources_outside_sample": 11,
+    "evidence_labels_by_record": {
+      "Unconfirmed": [
+        "AAR-M0059-R01",
+        "AAR-M0060-R01",
+        "AAR-M0065-R01",
+        "AAR-M0104-R01",
+        "AAR-M0105-R01",
+        "AAR-M0180-R02",
+        "AAR-M0186-R02",
+        "AAR-M0422-R01",
+        "AAR-M0515-R01",
+        "AAR-M0599-R01",
+        "AAR-M0647-R01",
+        "AAR-M0647-R02",
+        "AAR-M0741-R01",
+        "AAR-M0742-R01"
+      ],
+      "Shared source": [
+        "AAR-M0059-R02",
+        "AAR-M0104-R02",
+        "AAR-M0105-R02",
+        "AAR-M0180-R01",
+        "AAR-M0180-R03",
+        "AAR-M0180-R04",
+        "AAR-M0180-R05",
+        "AAR-M0186-R01",
+        "AAR-M0186-R03",
+        "AAR-M0186-R04",
+        "AAR-M0186-R05"
+      ],
+      "Transcript only": [
+        "AAR-M0225-R01",
+        "AAR-M0225-R02",
+        "AAR-M0225-R03",
+        "AAR-M0225-R04",
+        "AAR-M0225-R05",
+        "AAR-M0225-R06",
+        "AAR-M0225-R07",
+        "AAR-M0225-R08",
+        "AAR-M0225-R09"
+      ]
+    },
+    "note": "These labels refer to source access and reported values. They do not constitute a rerun or an estimated error rate."
+  },
+  "cyber_review": {
+    "measured_rows": 1283,
+    "study_source_urls": 42,
+    "report_rows": 44,
+    "report_source_urls": 28,
+    "additional_primary_urls": 4,
+    "review_scope": "The review checked report-to-model attribution and study references. Only selected benchmark rows were compared directly with source values.",
+    "edited_records": [
+      "CY0011",
+      "CY0192",
+      "CY0343",
+      "CY0633",
+      "CY0635",
+      "CY0645",
+      "CY0657",
+      "CY0666"
+    ]
+  },
+  "file_inventory": {
+    "AETERNAE-Model-Architecture-Atlas-2.0.1.pdf": {
+      "sha256": "042d9d41b7eebee346dc293abae2c625a9eb2eec9e3a11968550cd5986a9cf5d",
+      "bytes": 12495334
+    },
+    "README.md": {
+      "sha256": "539c05df095aa726784b18f1c7c095aa15f0ca8b2fdb1dce8d2def62fb7dd705",
+      "bytes": 1726
+    },
+    "CITATION.cff": {
+      "sha256": "8790ce460d9508ca6accf96dca3c2ee1fb605bddb1f38de7aa5aec75e9e3d462",
+      "bytes": 598
+    },
+    "LICENSE.md": {
+      "sha256": "0a8ab871bcb92cb11c1758d7469f56ee58ee7a7c7858f138563924c996922773",
+      "bytes": 6104
+    }
+  },
+  "integrity": "SHA256SUMS includes this manifest and the four payload files. The checksum file does not hash itself.",
+  "tag": "v2.0.1",
+  "release_date_new_york": "2026-12-12",
+  "editorial_license": {
+    "identifier": "CC-BY-SA-4.0",
+    "scope": "Original AETERNAE-owned editorial material only. Prior grants and third-party rights are unchanged."
+  }
+}

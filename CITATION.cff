@@ -1,0 +1,18 @@
+cff-version: "1.2.0"
+title: "AETERNAE Model Architecture Atlas"
+message: "Cite this edition by its version and use the original sources for individual findings."
+authors:
+  - name: "AETERNAE AI Research LLC"
+version: "2.0.1"
+type: dataset
+preferred-citation:
+  type: report
+  title: "AETERNAE Model Architecture Atlas"
+  authors:
+    - name: "AETERNAE AI Research LLC"
+  publisher:
+    name: "AETERNAE AI Research LLC"
+  edition: "Public Research Edition 2.0.1"
+  version: "2.0.1"
+  year: 2026
+  notes: "AET-PUB-ATLAS-002. December 12, 2026. See LICENSE.md for editorial scope and source credits."
